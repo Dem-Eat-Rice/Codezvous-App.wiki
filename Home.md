@@ -1,4 +1,4 @@
-# Welcome to the Codezvous Wiki!
+# Welcome to the Codezvous-App Wiki!
 
 _An application designed for programmers to get away from their desks and connect with other developers at fun events!_
 
