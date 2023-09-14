@@ -629,7 +629,7 @@ Returns a [success message](#success-message).
 {
   "id": 1,
   "username": "zagreus",
-  "email": "zagreus@codezvous.com"
+  "email": "zagreus@codezvous-app.com"
 }
 ```
 
@@ -639,7 +639,7 @@ Returns a [success message](#success-message).
 {
   "id": 1,
   "username": "zagreus",
-  "email": "zagreus@codezvous.com"
+  "email": "zagreus@codezvous-app.com"
 }
 ```
 
